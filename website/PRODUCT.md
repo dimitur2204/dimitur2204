@@ -18,13 +18,13 @@ This is a personal portfolio site for Dimitar Nizamov, a software engineer in Aa
 He builds the layer other developers build on. That claim spans three disciplines, and he keeps all three: frontend (a shared React/TypeScript component library behind every WISEflow frontend, WCAG 2.1 AA), fullstack (open-source donation payments at Podkrepi.bg, 73 merged PRs) and operations (a homelab of 26 self-hosted services run like production). It is a generalist position, and the connecting idea is infrastructure for others, not breadth for its own sake.
 
 ## Operating Context
-- Visitors read it on desktop and mobile, often moving between the site, the PDF CV (`assets/cv.pdf`), GitHub and LinkedIn.
+- Visitors read it on desktop and mobile, often moving between the site, GitHub and LinkedIn.
 - He is an EU citizen, open to relocation, and finishing a BEng at VIA University College in January 2027.
 
 ## Capabilities and Constraints
 - Static HTML/CSS/JS served as Cloudflare Workers static assets (`wrangler.jsonc`, `404-page` handling). PostHog analytics run via `assets/js/posthog.js`.
 - Pages: Index, Work & Projects, About me, 404, plus the CV PDF.
-- `tests/site.test.mjs` asserts landmarks, a skip link, a single h1, labelled primary navigation (work, about, cv.pdf) and a mailto link.
+- `tests/site.test.mjs` asserts landmarks, a skip link, a single h1, labelled primary navigation (work, about) and a mailto link.
 - Undecided: whether the multi-page structure, the static/no-build stack, the test contract and the Atkinson Hyperlegible typeface are binding for the redesign. When asked, the user marked none of them as binding.
 
 ## Brand Commitments

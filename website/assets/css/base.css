@@ -424,11 +424,6 @@ a.identity:hover .identity-name {
   text-decoration: inherit;
 }
 
-.nav-note {
-  color: var(--thread-soft);
-  font-weight: 400;
-}
-
 /* Discipline motifs are stitched in by motifs.js; until each is swapped
    for its inline drawing, the finished image is held back. */
 .stitch-motifs img.motif,

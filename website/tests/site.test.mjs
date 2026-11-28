@@ -18,11 +18,11 @@ for (const page of pages) {
     assert.equal((html.match(/<h1\b/g) || []).length, 1);
   });
 
-  test(`${page} exposes work, about, and résumé in labelled navigation`, () => {
+  test(`${page} exposes work and about in labelled navigation`, () => {
     const html = readPage(page);
     const nav = html.match(/<nav\b[^>]*aria-label="Primary"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
     assert.ok(nav, "Primary navigation must have an accessible label");
-    for (const href of ["work.html", "about-me.html", "cv.pdf"]) {
+    for (const href of ["work.html", "about-me.html"]) {
       assert.ok(nav.includes(`href="${href}"`), `${href} must be in the navigation`);
     }
     assert.match(html, /href="mailto:dimitur2204@gmail.com"/);

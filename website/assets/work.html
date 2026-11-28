@@ -6,7 +6,7 @@
     <title>Work &amp; Projects — Dimitar Nizamov</title>
     <meta
       name="description"
-      content="Five years of software work: the component library and frontend containers at UNIwise, open-source payments at Podkrepi.bg, Cloudflare deployments, and a 26-service homelab run like production."
+      content="Six years of software work: the component library and frontend containers at UNIwise, open-source payments at Podkrepi.bg, small open-source tools, and a 26-service homelab run like production."
     />
     <meta name="theme-color" content="#a8121e" />
     <link rel="icon" href="img/stitch/motif-frontend.svg" type="image/svg+xml" />
@@ -32,11 +32,6 @@
           <ul>
             <li><a href="work.html" aria-current="page"><span class="nav-label">Work &amp; Projects</span></a></li>
             <li><a href="about-me.html"><span class="nav-label">About me</span></a></li>
-            <li>
-              <a href="cv.pdf" target="_blank"
-                >Résumé <span class="nav-note">(PDF<span class="visually-hidden">, opens in a new tab</span>)</span></a
-              >
-            </li>
           </ul>
         </nav>
       </header>
@@ -45,10 +40,10 @@
         <header class="page-head">
           <h1>Work &amp; Projects</h1>
           <p class="lede">
-            Five years of software, most of it spent on the unglamorous layer
-            underneath the product: component libraries, the containers and
-            pipelines that ship them, the servers I run myself, and the tests
-            that keep all of it honest.
+            Six years of software, most of it spent on the unglamorous layer
+            underneath the product: component libraries and their docs, the
+            containers and pipelines that ship them, the servers I run myself,
+            and the tests that keep all of it honest.
           </p>
           <nav class="contents" aria-label="On this page">
             <ul>
@@ -77,7 +72,7 @@
                 <a href="https://uniwise.eu/" target="_blank" rel="noopener noreferrer">UNIwise<span class="visually-hidden"> (opens in a new tab)</span></a>
                 <span class="sub">· WISEflow</span>
               </h3>
-              <p class="entry-role">Part-Time Frontend Developer <span class="entry-place">· Aarhus, Denmark</span></p>
+              <p class="entry-role">Part-Time Developer <span class="entry-place">· Aarhus, Denmark</span></p>
               <p class="entry-summary">
                 WISEflow is one of the largest digital assessment platforms in
                 Scandinavia and Europe, used by universities in Denmark, Norway,
@@ -90,26 +85,36 @@
                     design system</strong
                   >
                   — the core dependency of every frontend in the company,
-                  consumed by 10 microfrontends and 15–20 engineers.
+                  consumed by 10 microfrontends and 15–20 engineers, released as
+                  versioned packages to a private npm registry.
                 </li>
                 <li>
-                  Leading its migration off Semantic UI React onto headless,
-                  unstyled primitives built against a Figma design system, keeping
-                  every existing application accessible to
-                  <strong>WCAG 2.1 Level AA</strong> throughout.
+                  Led an <strong>AI-first rewrite of the library's docs</strong>:
+                  JSDoc extracted from the components, Storybook exported as
+                  plain-text docs, an llms.txt index, and AI skills
+                  for documenting new components, so engineers' AI assistants
+                  generate correct library usage.
                 </li>
                 <li>
-                  Introduced the test suite from nothing: unit coverage in Vitest,
-                  visual regression in Cypress.
+                  Led the gradual modernisation of the component ecosystem and its
+                  bundling, migrating off Semantic UI React onto headless
+                  primitives built against a Figma design system, one step at a
+                  time without breaking the 10 microfrontends that depend on it,
+                  and keeping them at <strong>WCAG 2.1 Level AA</strong> throughout.
                 </li>
                 <li>
-                  Built and optimised the Docker containers our frontend repos
-                  are published from, and made their testing and linting steps
-                  faster, alongside the DevOps team.
+                  Introduced the library's first test suite: unit coverage in
+                  Vitest, visual regression in Playwright.
                 </li>
                 <li>
-                  Mentor interns and new frontend hires through code review,
-                  technical guidance and package work.
+                  Shipped and maintained frontends in a microservices
+                  architecture, and optimised the Docker workflows and CI/CD
+                  pipelines our frontend repos are published through, alongside
+                  the DevOps team.
+                </li>
+                <li>
+                  Mentored 2 interns through code review, technical guidance and
+                  frontend package work.
                 </li>
               </ul>
               <ul class="tags" aria-label="Tools">
@@ -120,8 +125,9 @@
                 <li>Rollup</li>
                 <li>Storybook</li>
                 <li>Vitest</li>
-                <li>Cypress</li>
+                <li>Playwright</li>
                 <li>Docker</li>
+                <li>LLM tooling</li>
               </ul>
             </div>
           </article>
@@ -153,10 +159,13 @@
                   across frontend and backend.
                 </li>
                 <li>
-                  Engineered the primary payment process end to end — React and
-                  Next.js on the front, Node.js, NestJS and Prisma behind it.
+                  Engineered the primary payment flow end to end — React and
+                  Next.js on the front, NestJS and Prisma on PostgreSQL behind it.
                 </li>
-                <li>Integrated Stripe for one-off card payments and recurring donations.</li>
+                <li>
+                  Integrated Stripe for one-off card payments and recurring
+                  donations, including their full billing lifecycle.
+                </li>
                 <li>
                   Wrote the Cypress visual and smoke tests covering the whole
                   donation journey.
@@ -167,6 +176,7 @@
                 <li>Next.js</li>
                 <li>NestJS</li>
                 <li>Prisma</li>
+                <li>PostgreSQL</li>
                 <li>Stripe</li>
                 <li>Cypress</li>
               </ul>
@@ -190,14 +200,16 @@
               </p>
               <ul class="stitched-list">
                 <li>
-                  <strong>Sole frontend engineer</strong> on the product, working
-                  alongside three backend developers.
+                  Led the frontend as its <strong>sole frontend engineer</strong>,
+                  integrating with a Python (FastAPI) backend built by three
+                  developers.
                 </li>
                 <li>
-                  Initiated and built the administration panel from scratch in
-                  React, TypeScript, Redux and React Bootstrap — it let admins
-                  publish marketplace templates that customers provisioned virtual
-                  machines from, much like DigitalOcean's.
+                  Initiated and built the internal admin panel from scratch in
+                  React, TypeScript, Redux and React Bootstrap — it let operations
+                  staff publish the VM templates customers provisioned machines
+                  from to the platform's marketplace, much like DigitalOcean's,
+                  without engineering help.
                 </li>
                 <li>
                   Worked into the Python backend and the Ansible playbooks doing
@@ -208,7 +220,7 @@
                 <li>React</li>
                 <li>TypeScript</li>
                 <li>Redux</li>
-                <li>Python</li>
+                <li>FastAPI</li>
                 <li>Ansible</li>
               </ul>
             </div>
@@ -296,6 +308,65 @@
             </div>
           </article>
 
+          <article class="entry" id="marketplace-list">
+            <div class="entry-meta">
+              <img class="entry-motif" src="img/stitch/motif-fullstack.svg" width="36" height="44" alt="" />
+              <p class="entry-kind">Tooling</p>
+              <p class="entry-date">2026</p>
+            </div>
+            <div class="entry-body">
+              <h3 class="entry-title">
+                <a href="https://github.com/dimitur2204/marketplace-list" target="_blank" rel="noopener noreferrer">AI second-hand listing automation<span class="visually-hidden"> (opens in a new tab)</span></a>
+              </h3>
+              <p class="entry-role">LLM pipeline <span class="entry-place">· Open source</span></p>
+              <ul class="stitched-list">
+                <li>
+                  A shell pipeline that pulls photos from Google Drive, uses an
+                  LLM to identify each item, writes a listing description with a
+                  reference link, and fills a Google Sheet ready to paste into
+                  resale sites.
+                </li>
+                <li>Used by 2 friends to list around 40 items.</li>
+              </ul>
+              <ul class="tags" aria-label="Tools">
+                <li>LLM APIs</li>
+                <li>Shell</li>
+                <li>Google Drive</li>
+                <li>Google Sheets</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="entry" id="grafana-touch-shim">
+            <div class="entry-meta">
+              <img class="entry-motif" src="img/stitch/motif-frontend.svg" width="36" height="36" alt="" />
+              <p class="entry-kind">Frontend</p>
+              <p class="entry-date">2026</p>
+            </div>
+            <div class="entry-body">
+              <h3 class="entry-title">
+                <a href="https://github.com/dimitur2204/grafana-touch-shim" target="_blank" rel="noopener noreferrer">Grafana touch shim<span class="visually-hidden"> (opens in a new tab)</span></a>
+              </h3>
+              <p class="entry-role">Userscript &amp; nginx proxy <span class="entry-place">· Open source</span></p>
+              <ul class="stitched-list">
+                <li>
+                  Adds touch gestures to Grafana's time series panels, a
+                  long-requested feature
+                  (<a href="https://github.com/grafana/grafana/issues/8799" target="_blank" rel="noopener noreferrer">grafana/grafana#8799<span class="visually-hidden"> (opens in a new tab)</span></a>).
+                </li>
+                <li>
+                  Translates touch into the events uPlot expects, inside a UI it
+                  doesn't control.
+                </li>
+              </ul>
+              <ul class="tags" aria-label="Tools">
+                <li>JavaScript</li>
+                <li>uPlot</li>
+                <li>nginx</li>
+              </ul>
+            </div>
+          </article>
+
           <article class="entry" id="homelab">
             <div class="entry-meta">
               <img class="entry-motif" src="img/stitch/motif-ops.svg" width="36" height="36" alt="" />
@@ -367,27 +438,29 @@
             <div class="entry-body">
               <h3 class="entry-title">VIA University College</h3>
               <p class="entry-role">
-                BEng Software Technology Engineering · ~10.4/12
+                BEng Software Technology Engineering · ~10/12 (UK 1st)
                 <span class="entry-place">· Horsens, Denmark</span>
               </p>
               <ul class="stitched-list">
                 <li>
                   Bachelor's project with the radiology department at
-                  <strong>Aarhus University Hospital</strong>, applying machine
-                  learning to medical imaging to relate organ health to biological
-                  age.
+                  <strong>Aarhus University Hospital</strong>: investigating
+                  state-of-the-art self-supervised imaging models, focused on
+                  DINOv3, on existing chest CTs from the NLST dataset to look for
+                  new potential signals of lung cancer.
                 </li>
                 <li>
-                  Coursework and hands-on projects weighted toward embedded C,
-                  databases and backend systems — deliberately the parts of the
-                  stack furthest from my day job.
+                  Most of my Python lives here: coursework in machine learning,
+                  stochastic modelling and statistics, algorithms and data
+                  structures, SQL, networking and cloud, and OOP in Java and C#.
                 </li>
               </ul>
               <ul class="tags" aria-label="Subjects">
-                <li>C</li>
                 <li>Python</li>
+                <li>PyTorch</li>
                 <li>Machine Learning</li>
-                <li>Databases</li>
+                <li>Statistics</li>
+                <li>SQL</li>
               </ul>
             </div>
           </article>
@@ -401,7 +474,15 @@
           <dl class="skill-groups">
             <div class="skill-group">
               <dt>Core</dt>
-              <dd>TypeScript, React, Next.js, HTML &amp; CSS, Redux, TanStack</dd>
+              <dd>TypeScript, JavaScript, React, Next.js, HTML &amp; CSS, Redux, TanStack</dd>
+            </div>
+            <div class="skill-group">
+              <dt>Backend</dt>
+              <dd>Node.js, NestJS, Prisma, PostgreSQL</dd>
+            </div>
+            <div class="skill-group">
+              <dt>ML &amp; AI</dt>
+              <dd>Python, PyTorch, scikit-learn, pandas, LLM APIs</dd>
             </div>
             <div class="skill-group">
               <dt>Testing</dt>
@@ -413,7 +494,7 @@
             </div>
             <div class="skill-group">
               <dt>Platform</dt>
-              <dd>Docker, Linux, Python, C</dd>
+              <dd>Docker, CI/CD, Linux, C</dd>
             </div>
             <div class="skill-group">
               <dt>Languages</dt>
@@ -441,7 +522,6 @@
               >LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a
             >
           </li>
-          <li><a href="cv.pdf" target="_blank">Résumé (PDF)<span class="visually-hidden"> (opens in a new tab)</span></a></li>
         </ul>
         <p class="footer-status">
           Aarhus, Denmark · EU citizen, open to relocation · BEng at VIA until
